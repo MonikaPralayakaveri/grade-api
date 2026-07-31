@@ -1,9 +1,11 @@
-from flask import Flask, request, jsonify
-from services import calculate_grade
-from validators import validate_student_data
+from flask import Flask
 from routes import register_routes
+from database import initialize_database
+
 
 app = Flask(__name__)
+
+initialize_database()
 
 register_routes(app)
 

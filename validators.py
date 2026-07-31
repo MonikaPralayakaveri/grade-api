@@ -4,7 +4,7 @@ def validate_student_data(data):
     if result:
         return result
     
-    result = validate_json(data)
+    result = validate_required_fields(data)
     if result:
         return result
     
